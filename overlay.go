@@ -579,6 +579,14 @@ func (o *Overlay) wndProc(h win.HWND, msg uint32, wp, lp uintptr) uintptr {
 				o.hwnd.Invalidate(true)
 			}
 			return 0
+		case win.VK_TAB:
+			// Tab moves down the list, Shift+Tab moves up.
+			if win.Modifiers()&win.MOD_SHIFT != 0 {
+				o.moveSel(-1)
+			} else {
+				o.moveSel(1)
+			}
+			return 0
 		case win.VK_UP:
 			o.moveSel(-1)
 			return 0

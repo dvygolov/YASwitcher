@@ -37,7 +37,7 @@ dependencies**, a single ~2 MB executable.
 1. Run `yas-switcher.exe`. It appears in the notification area.
 2. Press **Alt+Space** to open the switcher on the monitor under the cursor.
 3. Type part of a window title or process name to filter.
-4. `↑`/`↓` to choose, `Enter` to switch, `Esc` to cancel.
+4. `↑`/`↓` or `Tab`/`Shift+Tab` to move the selection, `Enter` to switch, `Esc` to cancel.
 5. Right-click the tray icon to change the hotkey, theme, monitor indicator,
    Alt+Tab replacement and autostart, or to exit.
 
